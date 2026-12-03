@@ -173,6 +173,8 @@ Fine-tune your content to resonate with search algorithms and your audience alik
  
 - [FirstSearch](https://firstsearch.ai/) - Done-for-you SEO articles for your website — 30 finished posts/month delivered to your CMS via webhook ($99).
 
+- [AIANDIA GEO Citability Auditor](https://www.aiandia.com/en/applications/auditeur-citabilite-geo/) - Browser-based checker evaluating content extractability and citation readiness for generative AI search engines.
+
 ## Rank Tracking
 
 Monitor your website's position in search results and gauge your SEO strategies' effectiveness.
